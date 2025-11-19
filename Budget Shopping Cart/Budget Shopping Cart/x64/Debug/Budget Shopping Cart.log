@@ -1,0 +1,3 @@
+﻿  Budget Shopping Cart.cpp
+C:\Users\festrada\source\repos\Budget Shopping Cart\Budget Shopping Cart\Budget Shopping Cart.cpp(42,10): warning C4804: '>': unsafe use of type 'bool' in operation
+  Budget Shopping Cart.vcxproj -> C:\Users\festrada\source\repos\Budget Shopping Cart\x64\Debug\Budget Shopping Cart.exe
